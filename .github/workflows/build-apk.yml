@@ -33,7 +33,7 @@ jobs:
           sdkmanager --install "platforms;android-35" "build-tools;35.0.0"
 
       - name: Extract project
-        run: unzip -o FrostProxy-Android-Prototype.zip -d .
+        run: unzip FrostProxy-Android-Fixed.zip
 
       - name: Build APK
         run: gradle -p FrostProxy :app:assembleDebug
